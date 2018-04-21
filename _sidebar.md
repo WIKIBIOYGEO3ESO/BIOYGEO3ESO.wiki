@@ -1,3 +1,0 @@
-* culo
-* tetas
-* pie
